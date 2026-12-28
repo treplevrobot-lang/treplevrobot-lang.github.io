@@ -1,0 +1,18 @@
+---
+layout: null
+permalink: /.well-known/assetlinks.json
+---
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.treplevrobot.theatre",
+      "sha256_cert_fingerprints": [
+        "89:99:7E:96:43:6F:DB:74:E2:4F:5D:90:D6:74:24:E0:9F:41:7F:97:26:B7:3B:6A:5F:8C:DB:CB:D4:B9:67:AD"
+      ]
+    }
+  }
+]
